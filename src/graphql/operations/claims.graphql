@@ -1,0 +1,42 @@
+query Claims($status: ClaimStatus) {
+  claims(status: $status) {
+    totalCount
+    statusCounts {
+      status
+      count
+    }
+    nodes {
+      id
+      patientRef
+      payer
+      procedureCode
+      submittedDate
+      status
+      billedAmount
+      paidAmount
+      denialReason {
+        code
+      }
+    }
+  }
+}
+
+query Claim($id: ID!) {
+  claim(id: $id) {
+    id
+    patientRef
+    payer
+    provider
+    procedureCode
+    procedureDescription
+    serviceDate
+    submittedDate
+    status
+    billedAmount
+    paidAmount
+    denialReason {
+      code
+      description
+    }
+  }
+}

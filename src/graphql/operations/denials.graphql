@@ -1,0 +1,9 @@
+query DenialReasonBreakdown($payer: String) {
+  denialReasonBreakdown(payer: $payer) {
+    code
+    description
+    count
+    deniedAmount
+  }
+  payers
+}
