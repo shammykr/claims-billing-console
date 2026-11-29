@@ -71,7 +71,7 @@ src/
 
 ## Running locally
 
-Requires Node 20 or newer.
+Requires Node 22 or newer (GraphQL Code Generator uses `fs.glob`).
 
 ```bash
 npm install
